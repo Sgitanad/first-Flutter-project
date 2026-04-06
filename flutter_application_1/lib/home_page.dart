@@ -1,3 +1,4 @@
+
 import 'package:flutter/material.dart';
 import 'pages/page1.dart'; // Import Page1
 import 'pages/page2.dart'; // Import Page2
@@ -28,6 +29,7 @@ class HomePage extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             // First row: Add Notes & Show Notes
+            
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -48,6 +50,7 @@ class HomePage extends StatelessWidget {
             const SizedBox(height: 40),
             
             // Second row: Modify Notes & Delete Notes
+            
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -107,3 +110,4 @@ class HomePage extends StatelessWidget {
     );
   }
 }
+
